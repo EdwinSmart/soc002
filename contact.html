@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Socotra Tours Travel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Top -->
+    <div class="header-top">
+        <div class="container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@socotratourstravel.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+254 722 638 082</span>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                <span>Socotra Tours</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="destinations.html" class="nav-link">Destinations</a>
+                <a href="themes.html" class="nav-link">Themes</a>
+                <a href="trip-info.html" class="nav-link">Trip Info</a>
+                <a href="our-agency.html" class="nav-link">Our Agency</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link active-page">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-secondary">Book Your Safari</a>
+                <div class="language-selector">
+                    <span>EN</span>
+                    <div class="flag">
+                        <i class="fas fa-flag-usa"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="height: 50vh; min-height: 300px; background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1534177616072-ef7dc120449d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Contact Us</h1>
+                <p class="hero-description">Get in touch to start planning your African safari adventure</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We're here to help you plan the perfect safari experience. Reach out through any of these channels.</p>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <div class="contact-method-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>+254 722 638 082</p>
+                    <p style="font-size: 0.875rem; color: var(--text-light); margin-top: 0.5rem;">Mon-Fri: 8am - 6pm EAT<br>Sat: 9am - 4pm EAT</p>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-method-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>info@socotratourstravel.com</p>
+                    <p style="font-size: 0.875rem; color: var(--text-light); margin-top: 0.5rem;">We respond within 24 hours</p>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-method-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+254 722 638 082</p>
+                    <p style="font-size: 0.875rem; color: var(--text-light); margin-top: 0.5rem;">Quick responses during business hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section" style="background-color: var(--light);">
+        <div class="container">
+            <h2 class="section-title">Send Us a Message</h2>
+            <p class="section-subtitle">Have a question or need more information? Fill out the form below and we'll get back to you soon.</p>
+            <div class="booking-form-container">
+                <form id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message *</label>
+                        <textarea id="message" name="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section">
+        <div class="container">
+            <h2 class="section-title">Book Your Safari Adventure</h2>
+            <p class="section-subtitle">Fill out the form below to start planning your unforgettable African safari experience.</p>
+            <div class="booking-form-container">
+                <form id="booking-form" action="https://formspree.io/f/xpzvqjqg" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName" class="form-label">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName" class="form-label">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookingEmail" class="form-label">Email Address *</label>
+                            <input type="email" id="bookingEmail" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="destination" class="form-label">Preferred Destination *</label>
+                        <select id="destination" name="destination" class="form-control" required>
+                            <option value="">Select a destination</option>
+                            <option value="maasai-mara">Maasai Mara, Kenya</option>
+                            <option value="serengeti">Serengeti, Tanzania</option>
+                            <option value="amboseli">Amboseli, Kenya</option>
+                            <option value="ngorongoro">Ngorongoro Crater, Tanzania</option>
+                            <option value="lake-nakuru">Lake Nakuru, Kenya</option>
+                            <option value="tsavo">Tsavo National Park, Kenya</option>
+                            <option value="custom">Custom Itinerary</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="travelers" class="form-label">Number of Travelers *</label>
+                            <input type="number" id="travelers" name="travelers" class="form-control" min="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget" class="form-label">Budget Range (per person) *</label>
+                            <select id="budget" name="budget" class="form-control" required>
+                                <option value="">Select budget range</option>
+                                <option value="500-1000">$500 - $1,000</option>
+                                <option value="1000-2000">$1,000 - $2,000</option>
+                                <option value="2000-3000">$2,000 - $3,000</option>
+                                <option value="3000+">$3,000+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="travelDate" class="form-label">Preferred Travel Date</label>
+                            <input type="date" id="travelDate" name="travelDate" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="duration" class="form-label">Trip Duration (days)</label>
+                            <input type="number" id="duration" name="duration" class="form-control" min="1">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingMessage" class="form-label">Special Requests / Additional Information</label>
+                        <textarea id="bookingMessage" name="message" class="form-control"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Location Section -->
+    <section class="section" style="background-color: var(--light);">
+        <div class="container">
+            <h2 class="section-title">Visit Our Office</h2>
+            <div class="about-content">
+                <div style="width: 100%; height: 400px; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center; color: white;">
+                        <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <p style="font-size: 1.25rem;">Map Location</p>
+                        <p>Nairobi, Kenya</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Socotra Tours Travel Office</h3>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-map-marker-alt feature-icon"></i>
+                            <span><strong>Address:</strong> Nairobi, Kenya</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock feature-icon"></i>
+                            <span><strong>Office Hours:</strong><br>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Closed</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-phone feature-icon"></i>
+                            <span><strong>Phone:</strong> +254 722 638 082</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-envelope feature-icon"></i>
+                            <span><strong>Email:</strong> info@socotratourstravel.com</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 1.5rem;">We welcome walk-in visitors! However, we recommend scheduling an appointment to ensure our safari experts are available to give you their full attention and help plan your perfect safari.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Socotra Tours</span>
+                    </div>
+                    <p>Premier African safari experiences based in Nairobi, Kenya. We create unforgettable wildlife adventures with expert guides and sustainable practices.</p>
+                    <div class="footer-contact">
+                        <div class="contact-item-footer">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <p>+254 722 638 082</p>
+                            </div>
+                        </div>
+                        <div class="contact-item-footer">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p>info@socotratourstravel.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item-footer">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p>Nairobi, Kenya</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Destinations</h3>
+                        <ul class="footer-links-list">
+                            <li><a href="destinations.html" class="footer-link"><i class="fas fa-chevron-right"></i> Maasai Mara</a></li>
+                            <li><a href="destinations.html" class="footer-link"><i class="fas fa-chevron-right"></i> Serengeti</a></li>
+                            <li><a href="destinations.html" class="footer-link"><i class="fas fa-chevron-right"></i> Amboseli</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Information</h3>
+                        <ul class="footer-links-list">
+                            <li><a href="our-agency.html" class="footer-link"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="gallery.html" class="footer-link"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                            <li><a href="trip-info.html" class="footer-link"><i class="fas fa-chevron-right"></i> Travel Tips</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact</h3>
+                        <ul class="footer-links-list">
+                            <li><a href="contact.html#booking" class="footer-link"><i class="fas fa-chevron-right"></i> Book Your Safari</a></li>
+                            <li><a href="contact.html" class="footer-link"><i class="fas fa-chevron-right"></i> Get a Quote</a></li>
+                            <li><a href="contact.html" class="footer-link"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Socotra Tours Travel. All rights reserved. | Nairobi, Kenya</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/254722638082" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
